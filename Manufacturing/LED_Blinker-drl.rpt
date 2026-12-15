@@ -1,0 +1,25 @@
+Drill report for LED_Blinker.kicad_pcb
+Created on 2026-12-14T19:39:49
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'LED_Blinker-PTH-drl.gbr' contains
+    plated through holes:
+    =============================================================
+    T1  0.800mm  0.0315"  (23 holes))
+    T2  0.900mm  0.0354"  (2 holes))
+    T3  1.300mm  0.0512"  (2 holes))
+    T4  1.500mm  0.0591"  (2 holes))
+
+    Total plated holes count 29
+
+
+Drill file 'LED_Blinker-NPTH-drl.gbr' contains
+    unplated through holes:
+    =============================================================
+
+    Total unplated holes count 0
