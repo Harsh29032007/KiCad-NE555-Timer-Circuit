@@ -34,21 +34,31 @@ The PCB layout was developed using KiCad and incorporates through-hole component
 ## 4. Repository Structure
 
 ```text
+## Repository Structure
+
+```text
 KiCad-NE555-Timer-Circuit/
 │
 ├── README.md
-├── LED_Blinker_BOM.csv
+│
+├── BOM/
+│   └── LED_Blinker_BOM.csv
+│
 ├── Project/
 │   ├── LED_Blinker.kicad_sch
 │   ├── LED_Blinker.kicad_pcb
 │   └── LED_Blinker.kicad_pro
+│
 ├── Images/
 │   ├── Frontside.png
 │   └── Backside.png
+│
 ├── Manufacturing/
 │   └── Gerber, drill and manufacturing report files
+│
 └── Documentation/
     └── PCB_Design_Overview.md
+```
 ```
 
 ## 5. Design and Verification
