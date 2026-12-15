@@ -34,9 +34,6 @@ The PCB layout was developed using KiCad and incorporates through-hole component
 ## 4. Repository Structure
 
 ```text
-## Repository Structure
-
-```text
 KiCad-NE555-Timer-Circuit/
 │
 ├── README.md
@@ -58,7 +55,7 @@ KiCad-NE555-Timer-Circuit/
 │
 └── Documentation/
     └── PCB_Design_Overview.md
-```
+
 ```
 
 ## 5. Design and Verification
